@@ -4,5 +4,4 @@ git status
 git add
 git clone
 git push
-Prepare a idea and presentation for codathon held on 1 august
-:wq
+rm - to delete the file. 
